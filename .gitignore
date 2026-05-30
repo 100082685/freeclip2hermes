@@ -1,0 +1,36 @@
+# ── 敏感文件 ──────────────────────────────
+.env
+*.pem
+*.key
+credentials.*
+secrets.*
+
+# ── Python ─────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# ── 运行时数据 ────────────────────────────
+gateway/data/
+
+# ── Android ────────────────────────────────
+android/*/app/build/
+android/*/.gradle/
+android/*/local.properties
+android/*/captures/
+*.iml
+.idea/
+.gradle/
+
+# ── IDE / 编辑器 ──────────────────────────
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── OS ─────────────────────────────────────
+.DS_Store
+Thumbs.db

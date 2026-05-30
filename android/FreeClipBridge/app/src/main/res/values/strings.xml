@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FreeClip Bridge</string>
+    <string name="settings">⚙</string>
+    <string name="settings_title">设置</string>
+    <string name="empty_hint">点击下方按钮开始语音指令</string>
+    <string name="btn_record">开始录音</string>
+    <string name="save">保存</string>
+    <string name="settings_gateway_url">Gateway 地址</string>
+    <string name="settings_gateway_token">鉴权 Token</string>
+</resources>
